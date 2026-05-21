@@ -47,7 +47,7 @@ function Signature() {
         </p>
 
         <div className="links">
-          <a href="mailto:archit@example.com">
+          <a href="mailto:arath21@uic.edu">
             <SigIcon.Mail style={{ width: 14, height: 14 }} />
             archit@example.com
           </a>
@@ -55,7 +55,7 @@ function Signature() {
             <SigIcon.Link style={{ width: 14, height: 14 }} />
             architr.vercel.app
           </a>
-          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/Archit1706" target="_blank" rel="noopener noreferrer">
             <SigIcon.Github style={{ width: 14, height: 14 }} />
             GitHub
           </a>
